@@ -6,12 +6,6 @@ literature-review information, chat with your saved papers, and write a one-page
 It supports OpenAlex, Semantic Scholar, arXiv, and optional IEEE Xplore searches. It stores topics,
 papers, chat history, and synopses in a local SQLite database.
 
-## Demo
-
-[![Watch the demo video](assets/demo-thumbnail.jpg)](assets/demo.mp4)
-
-Click the image above to watch the demo video.
-
 ## How it works
 
 ```mermaid
